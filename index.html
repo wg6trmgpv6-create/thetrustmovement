@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Trust Movement — Official Platform &amp; Policy Hub</title>
-  <meta name="description" content="America's Operating System Needs an Upgrade. Explore The Trust Movement's official 2-column statutory platform, citizen sortition governance, zero income tax, and the $17,500 Universal Investment Account." />
+  <title>The Trust Movement — Open-Source Civic &amp; Constitutional Platform</title>
+  <meta name="description" content="The Trust Movement is an open-source civic and constitutional upgrade—not a political party—designed to be adopted gradually, independently, and at any level of government." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:ital,wght@0,700;0,900;1,400&display=swap" rel="stylesheet" />
@@ -166,17 +166,29 @@
     .hero h1 {
       font-size: clamp(2.1rem, 4vw, 3.3rem);
       font-weight: 900;
-      max-width: 860px;
+      max-width: 880px;
       margin-bottom: 18px;
       color: #FFFFFF;
     }
 
     .hero p.lead {
-      font-size: 1.18rem;
-      max-width: 760px;
+      font-size: 1.15rem;
+      max-width: 820px;
       color: #FFEDD5;
-      margin-bottom: 32px;
+      margin-bottom: 16px;
       line-height: 1.65;
+    }
+
+    .hero p.sub-lead {
+      font-size: 1.02rem;
+      max-width: 820px;
+      color: #FEF3C7;
+      background: rgba(15, 23, 42, 0.28);
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 30px;
+      line-height: 1.6;
     }
 
     .hero-actions {
@@ -247,13 +259,13 @@
 
     .section-header p {
       color: var(--secondary-muted);
-      max-width: 740px;
+      max-width: 780px;
       font-size: 1.04rem;
     }
 
     .pillars-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
       gap: 20px;
     }
 
@@ -264,6 +276,11 @@
       border-radius: var(--radius);
       padding: 24px;
       box-shadow: var(--shadow-sm);
+    }
+
+    .pillar-card.featured {
+      border-top-color: var(--accent);
+      background: #FFFDF9;
     }
 
     .pillar-num {
@@ -316,11 +333,13 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
     }
 
     .branch-tag {
       font-family: 'Inter', sans-serif;
-      font-size: 0.74rem;
+      font-size: 0.76rem;
       font-weight: 700;
       background: var(--secondary);
       color: #FFFFFF;
@@ -829,10 +848,13 @@
   <!-- Hero -->
   <section id="top" class="hero">
     <div class="container">
-      <span class="hero-badge">Official Platform &amp; Constitutional Framework</span>
+      <span class="hero-badge">Open-Source Civic &amp; Constitutional Framework</span>
       <h1>America&rsquo;s Operating System Needs an Upgrade.</h1>
       <p class="lead">
-        Replacing career politicians, income taxes, and regulatory monopolies with citizen sortition, radical open-data transparency, a $17,500 Universal Investment Account, and market accountability through insurance.
+        <strong>The Trust Movement is not a political party.</strong> Political parties exist to win elections, manufacture tribal loyalty, and defeat &ldquo;the other side.&rdquo; The Trust Movement is an open-source civic and constitutional blueprint built to replace zero-sum partisan combat with rotating citizen judgment, radical transparency, a $17,500 Universal Investment Account, and market accountability through insurance.
+      </p>
+      <p class="sub-lead">
+        <strong>Modular &amp; Gradual at Any Level of Government:</strong> While these policies reinforce one another as a complete system, every plank is engineered to stand on its own—ready to be adopted independently, incrementally, by a city council, a state legislature, or the federal government.
       </p>
       <div class="hero-actions">
         <a href="#platform" class="btn btn-amber">Read the 2-Column Platform</a>
@@ -846,32 +868,37 @@
     <div class="container">
       <div class="section-header">
         <span class="section-kicker">Core Philosophy &amp; Guiding Doctrines</span>
-        <h2>Five Foundational Principles</h2>
-        <p>Every rule in The Trust Movement platform is built on a 10-to-20 year generational horizon designed to eliminate special-interest capture and expand citizen autonomy.</p>
+        <h2>Six Foundational Principles</h2>
+        <p>Built on a 10-to-20 year generational horizon to break partisan tribalism, eliminate special-interest capture, and restore trust in public institutions.</p>
       </div>
       <div class="pillars-grid">
-        <article class="pillar-card">
+        <article class="pillar-card featured">
           <span class="pillar-num">Doctrine 01</span>
+          <h3>True Representation Over Partisan Combat</h3>
+          <p>Competitive elections devolve into &ldquo;us vs. them&rdquo; tribalism that rewards wealth, ego, and demagoguery while locking out working parents. Pure-random citizen sortition—backed by job protection and a Citizen Transition Concierge—puts ordinary people in charge of the rules.</p>
+        </article>
+        <article class="pillar-card">
+          <span class="pillar-num">Doctrine 02</span>
           <h3>Radical Fairness</h3>
           <p>Universal, equal application of legal and economic rules across citizens, businesses, and regions—with zero tax carve-outs, corporate subsidies, or bailouts.</p>
         </article>
         <article class="pillar-card">
-          <span class="pillar-num">Doctrine 02</span>
+          <span class="pillar-num">Doctrine 03</span>
           <h3>Restraint &amp; Information Freedom</h3>
           <p>Shifting government away from prohibition and nanny-state mandates to unvarnished truth-telling via the open Public Vault and plain-language risk disclosures.</p>
         </article>
         <article class="pillar-card">
-          <span class="pillar-num">Doctrine 03</span>
+          <span class="pillar-num">Doctrine 04</span>
           <h3>Market Accountability via Insurance</h3>
           <p>Replacing bureaucratic regulatory agencies with mandatory third-party liability insurance covering 100% of potential harm and victim restitution.</p>
         </article>
         <article class="pillar-card">
-          <span class="pillar-num">Doctrine 04</span>
+          <span class="pillar-num">Doctrine 05</span>
           <h3>State as Accelerator &amp; Catalyst</h3>
-          <p>Driven by rotating citizen sortition rather than career electoral cycles, removing monopoly barriers to fast-track competition and compounding wealth.</p>
+          <p>Driven by rotating citizen assemblies rather than career electoral cycles, removing monopoly barriers to fast-track competition and compounding wealth.</p>
         </article>
         <article class="pillar-card">
-          <span class="pillar-num">Doctrine 05</span>
+          <span class="pillar-num">Doctrine 06</span>
           <h3>Federalist Realignment</h3>
           <p>Strict constitutional limits on federal authority, devolving domestic policy, land tenure, education, safety nets, and local infrastructure to the states.</p>
         </article>
@@ -885,12 +912,12 @@
       <div class="section-header">
         <span class="section-kicker">Citizen Sortition Governance</span>
         <h2>The Three Branches of Government</h2>
-        <p>A plain-English constitutional structure replacing partisan elections with rotating citizen assemblies, streamlined public services, and independent courts.</p>
+        <p>A plain-English constitutional structure replacing partisan campaigns with rotating citizen assemblies, streamlined public services, and independent courts.</p>
       </div>
       <div class="branches-grid">
         <div class="branch-card">
-          <h3>The Policy Branch <span class="branch-tag">Replaces Congress</span></h3>
-          <p>Pure random lottery assemblies of adult citizens (18+, not serving a criminal sentence; no cooling-off period; $500/day inflation-adjusted pay, zero benefits).</p>
+          <h3>The Policy Branch <span class="branch-tag">(Legislative)</span></h3>
+          <p>Pure random lottery assemblies of adult citizens (18+, not serving a criminal sentence; no cooling-off period; $500/day inflation-adjusted pay, zero benefits; statutory job protection &amp; Citizen Transition Concierge).</p>
           <ul>
             <li><strong>Boards (2-yr terms, 25% semi-annual turnover):</strong> Steering Board (500 fed / 250 state), Process Board (200 / 100), Oversight Board (200 / 100).</li>
             <li><strong>7 Domain Teams (200 / 100 each):</strong> Budget, Defense, Alliances, Justice, Operations, Economy, and Research.</li>
@@ -899,7 +926,7 @@
           </ul>
         </div>
         <div class="branch-card">
-          <h3>The Service Branch <span class="branch-tag">Replaces Executive</span></h3>
+          <h3>The Service Branch <span class="branch-tag">(Executive)</span></h3>
           <p>Reorganizes all federal administration into <strong>6 Services</strong> and <strong>21 Offices</strong> accountable directly to citizen Teams and the Oversight Board.</p>
           <ul>
             <li><strong>6 Services:</strong> Operations, Alliances, Defense, Enforcement, Information, and Justice.</li>
@@ -908,7 +935,7 @@
           </ul>
         </div>
         <div class="branch-card">
-          <h3>The Accountability Branch <span class="branch-tag">Replaces Judiciary</span></h3>
+          <h3>The Accountability Branch <span class="branch-tag">(Judicial)</span></h3>
           <p>Independent federal and state courts focused on constitutional limits, victim restitution, and nationwide litigation precedent.</p>
           <ul>
             <li><strong>Judicial Appointments:</strong> Supreme Court justices shortlisted by a Steering Board Task Group and confirmed by simple majority of the Justice Team.</li>
@@ -1040,7 +1067,7 @@
       <div class="section-header">
         <span class="section-kicker">Official 2-Column Platform</span>
         <h2>Statutory Rules &amp; Policy Justifications</h2>
-        <p>Every mandatory statutory rule on the left is paired directly with its economic, civic, and moral rationale on the right.</p>
+        <p>Every mandatory statutory rule on the left is paired directly with its economic, civic, and moral rationale on the right. Each section can be adopted independently and gradually at the local, state, or federal level.</p>
       </div>
 
       <div class="platform-controls">
@@ -1275,12 +1302,23 @@
           <div class="policy-row">
             <div class="policy-col left">
               <div class="col-mobile-label">Statutory Rule</div>
-              <h4>The Policy Branch: Boards, Teams, Task Groups &amp; Decision Groups</h4>
-              <p>Replaces Congress with opt-in pure random lottery assemblies (any adult citizen 18+ not serving a criminal sentence; no cooling-off period; 2-year terms with 25% semi-annual turnover; $500/day inflation-adjusted pay with zero benefits): <strong>Steering Board</strong> (500 federal), <strong>Process Board</strong> (200 federal, supplying lean skeleton staff and procedural rules), <strong>Oversight Board</strong> (200 federal), and <strong>7 Teams</strong> (200 each: <em>Budget, Defense, Alliances, Justice, Operations, Economy, Research</em>). <strong>Task Groups</strong> form via fresh lottery for complex/fast issues or candidate shortlists under a set time/resource budget ($500/day inflation-adjusted). <strong>Decision Groups</strong> (500 federal) are mandatory summonses (basic medical/military/emergency exemptions; fines and/or imprisonment for non-compliance) voting on single bills/amendments with front-loaded $500/day inflation-adjusted pay, dissolving after voting.</p>
+              <h4>The Policy Branch (Legislative): Boards, Teams, Task Groups &amp; Decision Groups</h4>
+              <p>Opt-in pure random lottery assemblies (any adult citizen 18+ not serving a criminal sentence; no cooling-off period; 2-year terms with 25% semi-annual turnover; $500/day inflation-adjusted pay with zero benefits; statutory job protection and remote/local hub access): <strong>Steering Board</strong> (500 federal), <strong>Process Board</strong> (200 federal, supplying lean skeleton staff and procedural rules), <strong>Oversight Board</strong> (200 federal), and <strong>7 Teams</strong> (200 each: <em>Budget, Defense, Alliances, Justice, Operations, Economy, Research</em>). <strong>Task Groups</strong> form via fresh lottery for complex/fast issues or candidate shortlists under a set time/resource budget ($500/day inflation-adjusted). <strong>Decision Groups</strong> (500 federal) are mandatory summonses (basic medical/military/emergency exemptions and temporary caregiver hardship deferrals; fines and/or imprisonment for non-compliance) voting on single bills/amendments with front-loaded $500/day inflation-adjusted pay, dissolving after voting.</p>
             </div>
             <div class="policy-col right">
               <div class="col-mobile-label">Justification</div>
               <p>Pure random sortition breaks permanent political classes, lobbyist capture, and factional gridlock while keeping everyday citizens grounded in ordinary life without career perks.</p>
+            </div>
+          </div>
+          <div class="policy-row">
+            <div class="policy-col left">
+              <div class="col-mobile-label">Statutory Rule</div>
+              <h4>Citizen Transition Concierge</h4>
+              <p>Housed strictly under <strong>Operations Service (Shared Services)</strong> to provide logistical-only transition support for summoned or drawn citizens—locating immediate drop-in child/dependent care, issuing employer job-protection notices, and arranging travel or secure remote-deliberation terminals—with zero policy influence and all vendor disbursements logged in the Public Vault.</p>
+            </div>
+            <div class="policy-col right">
+              <div class="col-mobile-label">Justification</div>
+              <p>Removes sudden logistical barriers so working parents, caregivers, and small business owners can serve seamlessly without staff steering policy decisions.</p>
             </div>
           </div>
           <div class="policy-row">
@@ -1297,8 +1335,8 @@
           <div class="policy-row">
             <div class="policy-col left">
               <div class="col-mobile-label">Statutory Rule</div>
-              <h4>The Service Branch: Appointments &amp; Removal Chain</h4>
-              <p>Replaces the executive branch with <strong>6 Services</strong> (<em>Operations, Alliances, Defense, Enforcement, Information, Justice</em>) and <strong>21 Offices</strong>. Steering Board convenes a <strong>Task Group</strong> to shortlist candidates for each Service head; matching <strong>Team</strong> confirms via <strong>simple majority</strong> (or requests a new shortlist from a new Task Group). Service heads select subordinate reports; Teams do not directly fire subordinates. Matching <strong>Team</strong> or <strong>Oversight Board</strong> may issue a <strong>2/3rds edict</strong> (including ordering a subordinate fired or overriding an emergency action), with the council&rsquo;s sole formal check if defied being <strong>removing the Service head by 2/3rds vote</strong>.</p>
+              <h4>The Service Branch (Executive): Appointments &amp; Removal Chain</h4>
+              <p>Organized into <strong>6 Services</strong> (<em>Operations, Alliances, Defense, Enforcement, Information, Justice</em>) and **21 Offices**. Steering Board convenes a <strong>Task Group</strong> to shortlist candidates for each Service head; matching <strong>Team</strong> confirms via <strong>simple majority</strong> (or requests a new shortlist from a new Task Group). Service heads select subordinate reports; Teams do not directly fire subordinates. Matching <strong>Team</strong> or <strong>Oversight Board</strong> may issue a <strong>2/3rds edict</strong> (including ordering a subordinate fired or overriding an emergency action), with the council&rsquo;s sole formal check if defied being <strong>removing the Service head by 2/3rds vote</strong>.</p>
             </div>
             <div class="policy-col right">
               <div class="col-mobile-label">Justification</div>
@@ -1308,7 +1346,7 @@
           <div class="policy-row">
             <div class="policy-col left">
               <div class="col-mobile-label">Statutory Rule</div>
-              <h4>The Accountability Branch &amp; Judicial Removal</h4>
+              <h4>The Accountability Branch (Judicial) &amp; Judicial Removal</h4>
               <p>Supreme Court justices are shortlisted by a Steering Board <strong>Task Group</strong>, confirmed via <strong>simple majority</strong> by the <strong>Justice Team</strong>, and removed/impeached only if <strong>both</strong> the <strong>Justice Team</strong> and the <strong>Oversight Board</strong> vote to impeach.</p>
             </div>
             <div class="policy-col right">
@@ -1369,7 +1407,7 @@
             <div class="policy-col left">
               <div class="col-mobile-label">Statutory Rule</div>
               <h4>State Policy Branch &amp; Service Alignment</h4>
-              <p>Mirrors the federal sortition structure at the state level with halved assembly sizes: <strong>Steering Board</strong> (250), <strong>Process Board</strong> (100), <strong>Oversight Board</strong> (100), <strong>7 Teams</strong> (100 each), <strong>Task Groups</strong>, and <strong>Decision Groups</strong> (250) under the same lottery, term, turnover, summons, and $500/day inflation-adjusted pay rules, paired with state-level <strong>Service</strong> offices and <strong>3/4ths state Decision Group ratification</strong> for constitutional amendments.</p>
+              <p>Mirrors the federal sortition structure at the state level with halved assembly sizes: <strong>Steering Board</strong> (250), <strong>Process Board</strong> (100), <strong>Oversight Board</strong> (100), <strong>7 Teams</strong> (100 each), <strong>Task Groups</strong>, and <strong>Decision Groups</strong> (250) under the same lottery, term, turnover, summons, job-protection, concierge, and $500/day inflation-adjusted pay rules, paired with state-level <strong>Service</strong> offices and <strong>3/4ths state Decision Group ratification</strong> for constitutional amendments.</p>
             </div>
             <div class="policy-col right">
               <div class="col-mobile-label">Justification</div>
@@ -1473,42 +1511,43 @@
     <div class="container">
       <div class="section-header">
         <span class="section-kicker">Appendix &bull; Operational Taxonomy</span>
-        <h2>The Service Branch: 6 Services &amp; 21 Offices</h2>
-        <p>All legacy federal departments and agencies are consolidated into six functional Services overseen by their matching Policy Branch Teams.</p>
+        <h2>The Service Branch: 6 Services, Policy Teams &amp; 21 Offices</h2>
+        <p>All legacy federal departments and agencies are consolidated into six functional Services alongside their overseeing Policy Branch Teams.</p>
       </div>
 
       <div class="taxonomy-table-wrap">
         <table class="taxonomy-table">
           <thead>
             <tr>
-              <th>Service (Matching Policy Team)</th>
+              <th>Service</th>
+              <th>Policy Branch Team</th>
               <th>Functional Office</th>
               <th>Replaced Legacy Agencies &amp; Functional Units</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>1. Operations</strong> (Operations Team)</td><td>Accounts</td><td>ACL, BFS, CMS, IRS, OFAC, OMB, OSERS, SSA, VBA, VHA</td></tr>
-            <tr><td><strong>1. Operations</strong> (Operations Team)</td><td>Emergencies</td><td>CDC, CESER, CISA, FEMA</td></tr>
-            <tr><td><strong>1. Operations</strong> (Operations Team)</td><td>Shared Services</td><td>GSA, OPM</td></tr>
-            <tr><td><strong>2. Alliances</strong> (Alliances Team)</td><td>Cooperation</td><td>AF, EAP, EUR, IO, NEA, SCA, PRM, WHA</td></tr>
-            <tr><td><strong>2. Alliances</strong> (Alliances Team)</td><td>Trade</td><td>DFS, PM, USTR</td></tr>
-            <tr><td><strong>2. Alliances</strong> (Alliances Team)</td><td>Travel</td><td>CA, ECA</td></tr>
-            <tr><td><strong>3. Defense</strong> (Defense Team)</td><td>Guard</td><td>Army</td></tr>
-            <tr><td><strong>3. Defense</strong> (Defense Team)</td><td>Officers</td><td>DLA, DSCA</td></tr>
-            <tr><td><strong>3. Defense</strong> (Defense Team)</td><td>Pilots</td><td>Air Force, MDA, Navy, NNSA, Space</td></tr>
-            <tr><td><strong>3. Defense</strong> (Defense Team)</td><td>Police</td><td>DS, INL</td></tr>
-            <tr><td><strong>3. Defense</strong> (Defense Team)</td><td>Special Forces</td><td>Marines</td></tr>
-            <tr><td><strong>4. Enforcement</strong> (Justice Team)</td><td>Coast and Borders</td><td>CBP, DEA, ICE, TSA, USCG</td></tr>
-            <tr><td><strong>4. Enforcement</strong> (Justice Team)</td><td>Marshals</td><td>USMS, BOP</td></tr>
-            <tr><td><strong>5. Information</strong> (Economy / Research Teams)</td><td>Economy</td><td>Antitrust, APHIS, ARS, BEA, BIS, CEA, CFPB, CFTC, CPSC, ERS, FAS, FCC, FDIC, FinCEN, FTC, ILAB, ITA, NASS, OCC, RD, SBA, SEC, TTB, USPTO</td></tr>
-            <tr><td><strong>5. Information</strong> (Justice Team)</td><td>Justice</td><td>ATF, FBI, FLETC, USSS</td></tr>
-            <tr><td><strong>5. Information</strong> (Research Team)</td><td>People</td><td>AHRQ, ACF, ATSDR, BIA, BLS, Census, CPD, EOIR, EBSA, ETA, FDA, FHA, FSA, HRSA, IES, IHS, MSHA, NIG, NLRB, OESE, OFCCP, ONDCP, OPE, OSHA, PIH, SAMHSA, USCIS</td></tr>
-            <tr><td><strong>5. Information</strong> (Economy Team)</td><td>Resources</td><td>AMS, BLM, BOEM, BSEE, CEQ, EDA, EERE, EIA, EM, EPA, FAA, FECM, FERC, FHWA, FMC, FMCSA, FNS, FRA, FSA, FSIS, FTA, MARAD, NE, NHTSA, NPS, NRC, NRCS, NTSB, OSMRE, PHMSA, RMA, SC, USBR, USFS, USFWS</td></tr>
-            <tr><td><strong>5. Information</strong> (Research Team)</td><td>Science</td><td>ARPA-E, NASA, NIST, NOAA, NSF, NTIA, OSTP, USGS</td></tr>
-            <tr><td><strong>5. Information</strong> (Defense / Oversight)</td><td>Security</td><td>CIA, DARPA, DIA, DTRA, INR, NGA, NRO, NSA, NSC</td></tr>
-            <tr><td><strong>6. Justice</strong> (Justice Team)</td><td>Attorneys</td><td>USAO, FEC</td></tr>
-            <tr><td><strong>6. Justice</strong> (Justice Team)</td><td>Civil Rights</td><td>Civil Rights, EEOC, FHEO, OCR, WHD</td></tr>
-            <tr><td><strong>6. Justice</strong> (Justice Team)</td><td>Security</td><td>NSD</td></tr>
+            <tr><td><strong>1. Operations</strong></td><td>Operations Team</td><td>Accounts</td><td>ACL, BFS, CMS, IRS, OFAC, OMB, OSERS, SSA, VBA, VHA</td></tr>
+            <tr><td><strong>1. Operations</strong></td><td>Operations Team</td><td>Emergencies</td><td>CDC, CESER, CISA, FEMA</td></tr>
+            <tr><td><strong>1. Operations</strong></td><td>Operations Team</td><td>Shared Services</td><td>GSA, OPM <em>(plus Citizen Transition Concierge)</em></td></tr>
+            <tr><td><strong>2. Alliances</strong></td><td>Alliances Team</td><td>Cooperation</td><td>AF, EAP, EUR, IO, NEA, SCA, PRM, WHA</td></tr>
+            <tr><td><strong>2. Alliances</strong></td><td>Alliances Team</td><td>Trade</td><td>DFS, PM, USTR</td></tr>
+            <tr><td><strong>2. Alliances</strong></td><td>Alliances Team</td><td>Travel</td><td>CA, ECA</td></tr>
+            <tr><td><strong>3. Defense</strong></td><td>Defense Team</td><td>Guard</td><td>Army</td></tr>
+            <tr><td><strong>3. Defense</strong></td><td>Defense Team</td><td>Officers</td><td>DLA, DSCA</td></tr>
+            <tr><td><strong>3. Defense</strong></td><td>Defense Team</td><td>Pilots</td><td>Air Force, MDA, Navy, NNSA, Space</td></tr>
+            <tr><td><strong>3. Defense</strong></td><td>Defense Team</td><td>Police</td><td>DS, INL</td></tr>
+            <tr><td><strong>3. Defense</strong></td><td>Defense Team</td><td>Special Forces</td><td>Marines</td></tr>
+            <tr><td><strong>4. Enforcement</strong></td><td>Justice Team</td><td>Coast and Borders</td><td>CBP, DEA, ICE, TSA, USCG</td></tr>
+            <tr><td><strong>4. Enforcement</strong></td><td>Justice Team</td><td>Marshals</td><td>USMS, BOP</td></tr>
+            <tr><td><strong>5. Information</strong></td><td>Economy Team</td><td>Economy</td><td>Antitrust, APHIS, ARS, BEA, BIS, CEA, CFPB, CFTC, CPSC, ERS, FAS, FCC, FDIC, FinCEN, FTC, ILAB, ITA, NASS, OCC, RD, SBA, SEC, TTB, USPTO</td></tr>
+            <tr><td><strong>5. Information</strong></td><td>Justice Team</td><td>Justice</td><td>ATF, FBI, FLETC, USSS</td></tr>
+            <tr><td><strong>5. Information</strong></td><td>Research Team</td><td>People</td><td>AHRQ, ACF, ATSDR, BIA, BLS, Census, CPD, EOIR, EBSA, ETA, FDA, FHA, FSA, HRSA, IES, IHS, MSHA, NIG, NLRB, OESE, OFCCP, ONDCP, OPE, OSHA, PIH, SAMHSA, USCIS</td></tr>
+            <tr><td><strong>5. Information</strong></td><td>Economy Team</td><td>Resources</td><td>AMS, BLM, BOEM, BSEE, CEQ, EDA, EERE, EIA, EM, EPA, FAA, FECM, FERC, FHWA, FMC, FMCSA, FNS, FRA, FSA, FSIS, FTA, MARAD, NE, NHTSA, NPS, NRC, NRCS, NTSB, OSMRE, PHMSA, RMA, SC, USBR, USFS, USFWS</td></tr>
+            <tr><td><strong>5. Information</strong></td><td>Research Team</td><td>Science</td><td>ARPA-E, NASA, NIST, NOAA, NSF, NTIA, OSTP, USGS</td></tr>
+            <tr><td><strong>5. Information</strong></td><td>Defense Team / Oversight Board</td><td>Security</td><td>CIA, DARPA, DIA, DTRA, INR, NGA, NRO, NSA, NSC</td></tr>
+            <tr><td><strong>6. Justice</strong></td><td>Justice Team</td><td>Attorneys</td><td>USAO, FEC</td></tr>
+            <tr><td><strong>6. Justice</strong></td><td>Justice Team</td><td>Civil Rights</td><td>Civil Rights, EEOC, FHEO, OCR, WHD</td></tr>
+            <tr><td><strong>6. Justice</strong></td><td>Justice Team</td><td>Security</td><td>NSD</td></tr>
           </tbody>
         </table>
       </div>
@@ -1519,13 +1558,13 @@
   <section id="join" class="cta-section">
     <div class="container cta-grid">
       <div class="cta-copy">
-        <span class="hero-badge">Open Civic Reform</span>
+        <span class="hero-badge">Open-Source Civic Upgrade</span>
         <h2>Join The Trust Movement</h2>
         <p>
-          Help build a governance framework where ordinary citizens make the rules, public data is open by default, and productive human effort is never taxed.
+          Help advance a modular civic framework where ordinary citizens write the rules, public data is open by default, and productive human effort is never taxed.
         </p>
         <p>
-          Subscribe for platform updates, constitutional amendment drafts, and deployment announcements.
+          Subscribe for platform updates, standalone policy modules, and constitutional amendment drafts.
         </p>
       </div>
       <div class="substack-card">
@@ -1539,8 +1578,8 @@
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>The Trust Movement</strong> &bull; Official Platform &amp; Constitutional Framework</div>
-      <div>Radical Fairness &bull; Open Data &bull; Citizen Sortition</div>
+      <div><strong>The Trust Movement</strong> &bull; Open-Source Civic &amp; Constitutional Framework</div>
+      <div>Modular Reform &bull; Open Data &bull; Citizen Sortition</div>
     </div>
   </footer>
 
